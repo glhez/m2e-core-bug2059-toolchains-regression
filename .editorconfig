@@ -1,0 +1,22 @@
+root=true
+
+# do not edit launch manually.
+# Eclipse will keep updating them and it will be a hassle in the end.
+[*.launch]
+charset = utf-8
+
+[*.{bash,sh,yml,yaml,json,jsonc,json5,xml,xsd,xsl,java}]
+charset = utf-8
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.md]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{bash,sh}]
+end_of_line = lf
+

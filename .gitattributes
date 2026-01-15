@@ -1,0 +1,5 @@
+*.sh   eol=lf
+*.bash eol=lf
+mvnw                                  eol=lf
+mvnwDebug                             eol=lf
+.mvn/wrapper/maven-wrapper.properties eol=lf
